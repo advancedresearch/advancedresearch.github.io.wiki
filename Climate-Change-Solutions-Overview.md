@@ -1,5 +1,10 @@
 Here is an overview of technologies to solve or mitigate climate change:
 
+- Artificial intelligence
+  - Assist in engineering design
+  - Analyze data
+  - Control mobile units
+  - Automated transport
 - Battery technology
   - Store energy
 - Education
