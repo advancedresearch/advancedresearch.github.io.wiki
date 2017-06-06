@@ -7,6 +7,8 @@ Here is an overview of technologies to solve or mitigate climate change:
   - Automated transport
 - Battery technology
   - Store energy
+- Biking lanes
+  - Reduce emissions on short distance personal transport
 - Biochar
   - Increase soil fertility
   - Long term storage of CO2
