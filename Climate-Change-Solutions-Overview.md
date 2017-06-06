@@ -1,0 +1,24 @@
+Here is an overview of technologies to solve or mitigate climate change:
+
+- Battery technology
+  - Store energy
+- Education
+  - Increase understanding of systems
+  - Reduce fertility in developing countries to sustainable levels
+  - Reduce extremism/intolerance/nationalism
+- Microalgae
+  - Biofuel
+  - Food
+  - Valuable chemicals
+  - Utilize waste water as fertilizer
+- Marine cloud brightening
+  - Reduce global warming
+  - Control precipitation
+  - Improve climate models by signal detection
+- Sea weed
+  - Food
+  - Counter-act ocean acidification
+- Solar energy
+  - Generate electricity
+- Wind energy
+  - Generate electricity
