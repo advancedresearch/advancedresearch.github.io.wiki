@@ -32,5 +32,7 @@ Here is an overview of technologies to solve or mitigate climate change:
   - Generate electricity
 - Underwater cities
   - Relocate people displaced by rising ocean levels
+- Wave energy
+  - Generate electricity
 - Wind energy
   - Generate electricity
