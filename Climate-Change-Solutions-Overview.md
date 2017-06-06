@@ -14,6 +14,9 @@ Here is an overview of technologies to solve or mitigate climate change:
   - Increase understanding of systems
   - Reduce fertility in developing countries to sustainable levels
   - Reduce extremism/intolerance/nationalism
+- Flettner rotor
+  - Reduce emissions and save fuel on cargo ships
+  - Generate electricity from high altitude wind
 - Microalgae
   - Biofuel
   - Food
