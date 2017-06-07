@@ -28,6 +28,8 @@ Here is an overview of technologies to solve or mitigate climate change:
   - Reduce global warming
   - Control precipitation
   - Improve climate models by signal detection
+- Nanotechnology
+  - Advanced environmental cleanup
 - Reduce economic inequality
   - Free up time for more people to learn and think creatively
 - Sea weed
